@@ -1,0 +1,5 @@
+dataset,split,mean_pairwise_jaccard
+BBBP,random,0.11292289452427733
+BBBP,scaffold,0.33100991170886596
+BACE,random,0.11101572736150729
+BACE,scaffold,0.4652201963676017
